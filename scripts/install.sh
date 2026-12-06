@@ -38,7 +38,7 @@ RAW_XDEV_URL="https://raw.githubusercontent.com/avrahtac/xdev/main/src/xdev.py"
 clear 2>/dev/null || true
 
 echo -e "${BOLD}xdev toolchain installer (v0.1.0-alpha)${RESET}"
-echo -e "developed by Atharva Chitale | XenevaSs (c) Manas Kamal Choudhary & Team\n"
+echo -e "developed by Atharva Chitale | XenevaOs (c) Manas Kamal Choudhary & Team\n"
 
 # -----------------------------------------------------------------------------
 # 1. License Agreement
